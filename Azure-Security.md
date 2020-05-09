@@ -1,2 +1,2 @@
-Key vault
-Storage account
+* The data factory has *list* and *get* access to the secrets in the key vault, set by access policy.
+* The data factory has *storage blob data contributor* access to the storage account, set by access control (IAM).
