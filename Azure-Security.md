@@ -1,0 +1,2 @@
+Key vault
+Storage account
